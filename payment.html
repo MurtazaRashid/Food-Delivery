@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Payment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">🍔 Foodie</a>
+    <a href="menu.html">Back to Menu</a>
+</header>
+
+<div class="payment-container">
+    <h2>Checkout & Payment</h2>
+
+    <div class="order-summary">
+        <h3>Your Order Summary</h3>
+        <div id="paymentItems"></div>
+        <h3 id="paymentTotal">Total: Rs. 0</h3>
+    </div>
+
+    <h3>Delivery Information</h3>
+
+    <form id="paymentForm">
+        <input type="text" id="deliveryName"
+               placeholder="Full Name" required>
+
+        <input type="tel" id="phone"
+               placeholder="Phone Number" required>
+
+        <textarea id="address"
+                  placeholder="Complete Delivery Address"
+                  required></textarea>
+
+        <h3>Select Payment Method</h3>
+
+        <label class="payment-option">
+            <input type="radio" name="payment"
+                   value="Cash on Delivery" checked>
+            Cash on Delivery
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="payment"
+                   value="Credit/Debit Card">
+            Credit / Debit Card (Demo)
+        </label>
+
+        <button type="submit">Place Order</button>
+    </form>
+
+    <div id="successMessage"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<header>
+    <a href="./index.html" class="logo">🍔 Foodie</a>
+
+    <div>
+        Welcome, <span id="welcomeName">Customer</span>
+    </div>
+
+    <button onclick="logoutUser()">Logout</button>
+</header>
+
+<main class="menu-container">
+    <h2>Explore Our Menu</h2>
+    <p>Choose your favourite food and add it to your cart.</p>
+
+    <div class="food-grid">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+            <h3>Cheese Burger</h3>
+            <p>Rs. 650</p>
+            <button onclick="addToCart('Cheese Burger',650)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-157 pizza?w=500" alt="Pizza" onerror="this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500'">
+            <h3>Italian Pizza</h3>
+            <p>Rs. 1200</p>
+            <button onclick="addToCart('Italian Pizza',1200)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Pasta">
+            <h3>Chicken Pasta</h3>
+            <p>Rs. 850</p>
+            <button onclick="addToCart('Chicken Pasta',850)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500" alt="Fries">
+            <h3>French Fries</h3>
+            <p>Rs. 350</p>
+            <button onclick="addToCart('French Fries',350)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500" alt="Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rs. 500</p>
+            <button onclick="addToCart('Chocolate Cake',500)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500" alt="Drink">
+            <h3>Cold Drink</h3>
+            <p>Rs. 200</p>
+            <button onclick="addToCart('Cold Drink',200)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div class="cart-box">
+        <h2>🛒 Your Shopping Cart</h2>
+        <div id="cartItems">No items added yet.</div>
+        <h3 id="total">Total: Rs. 0</h3>
+        <button onclick="goToPayment()">Proceed to Payment</button>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

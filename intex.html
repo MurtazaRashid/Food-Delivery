@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-box">
+        <h1>🍔 Foodie</h1>
+        <h2>Welcome!</h2>
+        <p>Order your favourite food online.</p>
+
+        <form id="loginForm">
+            <input type="text" id="customerName"
+                   placeholder="Your Full Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Email Address" required>
+
+            <input type="password" id="password"
+                   placeholder="Password" required minlength="4">
+
+            <button type="submit">Continue to Order</button>
+        </form>
+
+        <p class="small-text">
+            Fresh Food | Fast Delivery | Best Quality
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
